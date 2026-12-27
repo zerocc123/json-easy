@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-Hans"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="将 JSON 粘贴到编辑器，按 ⌘1 整理缩进。也可以通过「文件 → 载入示例」熟悉操作。
+">
+<title>技术支持 · JSON Easy</title>
+<link rel="icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head><body id="top">
+<header><a class="brand" href="./"><img src="icon.png" width="44" height="44" alt="">JSON Easy</a>
+<nav aria-label="主导航"><a href="support.html" aria-current="page">技术支持</a><a href="privacy.html">隐私政策</a></nav></header>
+<main>
+<div class="hero">
+<div><div class="note">JSON Easy 1.0 · macOS 14 及以上</div>
+<h1>技术支持</h1><p>将 JSON 粘贴到编辑器，按 <kbd>⌘1</kbd> 整理缩进。也可以通过「文件 → 载入示例」熟悉操作。
+</p></div>
+<div class="graphic" aria-hidden="true"><div class="window">
+<div class="dots"><i></i><i></i><i></i></div>
+<pre>{
+  "app": <em>"JSON Easy"</em>,
+  "ready": <b>true</b>
+}</pre></div></div>
+</div>
+<div class="layout">
+<aside><nav aria-label="本页目录"><a href="#shortcuts">常用快捷键</a><a href="#faq">常见问题</a><a href="#purchase">购买与恢复</a></nav>
+<div class="contact"><h2>联系开发者</h2>
+<a href="mailto:jsoneasy@163.com">jsoneasy@163.com <span aria-hidden="true">↗</span></a><p>请注明应用版本、macOS 版本和复现步骤。仅附虚构示例，避免发送私密数据。</p></div></aside>
+<article><section id="shortcuts"><h2>常用快捷键</h2><ul class="keys"><li>格式化<kbd>⌘1</kbd></li><li>删除排版空白<kbd>⌘2</kbd></li><li>压缩并转义<kbd>⌘3</kbd></li><li>去除一层转义<kbd>⌘4</kbd></li><li>补全缺失符号<kbd>⌘J</kbd></li><li>复制全文<kbd>⇧⌘C</kbd></li><li>打开结构树<kbd>⌥⌘2</kbd></li><li>差异对比（Pro）<kbd>⇧⌘D</kbd></li></ul></section><section id="faq"><h2>常见问题</h2><div class="questions"><details><summary>如何打开文件和保存副本？</summary><p>按 <kbd>⌘O</kbd> 打开 UTF-8 文本，或把文件拖进编辑器。按 <kbd>⌘S</kbd> 保存副本，按 <kbd>⇧⌘S</kbd> 另存为新文件。批量格式化会在所选文件夹中生成副本。</p></details><details><summary>JSON 不完整，红色符号会写入文稿吗？</summary><p>按 <kbd>⌘1</kbd> 可尝试排版。红色符号会在缺口处预览，确认前不会随正文一起复制或保存。用底部箭头逐处查看，点击符号即可补全该处。红色波浪线表示需要手动检查，例如缺少字段值。</p><p>单个位置可以免费修复。Pro 用户可按 <kbd>⌘J</kbd> 一次补齐能确定的逗号、冒号、括号和双引号。按 <kbd>⌘Z</kbd> 撤销整批补全，按 <kbd>⇧⌘Z</kbd> 重做。</p></details><details><summary>怎样复制包含当前字段的子树？</summary><p>按 <kbd>⌥⌘2</kbd> 打开结构树，选中节点后按 <kbd>⌘C</kbd>。例如选中 items 字段会复制 <code>{&quot;items&quot;:[1,2]}</code>。选中数组元素会复制该元素本身，选中根节点会复制整个文稿。路径旁的链接按钮可复制 JSONPath。</p><p>按 <kbd>⌥⌘1</kbd> 返回文本。使用 Pro 时，按 <kbd>⌥⌘3</kbd> 可进入关系图，用触控板捏合缩放、拖动平移，双击容器节点聚焦子树。</p></details><details><summary>大文件只显示了一部分，如何查看和对比全文？</summary><p>超长单行会进入分段预览。格式化、复制全文和另存仍然处理整个文稿。此时 <kbd>⌘F</kbd> 仅查找当前段。切换到「全文编辑」可查找全文，内存占用可能增加。</p><p>Pro 用户可按 <kbd>⇧⌘D</kbd> 打开对比窗口，将两个文件分别拖入左右两侧。两侧都能直接编辑和独立另存。停输约半秒后，应用会重新比较全文。点击差异列表可定位修改，导出时会保留完整差异报告。</p></details><details><summary>如何彻底清除文稿和本地历史？</summary><p>工具栏的「清空」可以撤销。若要同时移除当前文稿和撤销记录，请选择「编辑 → 清空并移除撤销记录」。</p><p>历史与收藏单独存放。请在「Pro 工具 → 历史与收藏」删除记录。「清空历史」会保留收藏，收藏需逐条删除。自动记录默认关闭，启用后历史以明文存放在 Mac 上。</p></details></div></section><section id="purchase"><h2>购买与恢复</h2><div class="questions"><details><summary>免费版和 Pro 有哪些区别？</summary><p>格式化、压缩、转义、单处补全、结构树和复制子树均可免费使用。JSON Easy Pro 一次买断，无需订阅。Pro 支持多处补全、使用自己的数据生成关系图、导出图片、差异对比、JSONPath 查询、模型代码生成、格式互转、批量格式化、历史与收藏。</p><p>选择「JSON Easy → JSON Easy Pro…」可查看当地 App Store 显示的价格。若没有显示价格，请检查网络连接、App Store 登录状态和所在地区的可用性。</p></details><details><summary>重装后或已付款却没解锁，怎么办？</summary><p>请先确认 Mac 上的 App Store 登录了原购买账户。联网后，选择「JSON Easy → 恢复购买…」，按系统提示完成验证。若仍未解锁，请联系技术支持，避免重复付款。付款和退款由 Apple 处理。</p></details></div></section></article>
+</div></main>
+<footer><span>© 2026 JSON Easy</span><a href="#top">返回顶部 ↑</a></footer>
+</body></html>
